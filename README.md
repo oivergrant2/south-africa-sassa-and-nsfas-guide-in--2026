@@ -1,4 +1,4 @@
-# south-africa-sassa-and-nsfas-guide-in--2026
+# south-africa-sassa-and-nsfas-guide-in-2026
 A practical guide to South African SASSA social grants, SRD R370 status checks, NSFAS student funding, corporate bursaries, and SETA learnerships.
 A Practical Guide to SASSA Social Grants, SRD R370 Checks, and Student Funding in South Africa
 Accessing reliable financial support and higher education funding is vital for millions of households, students, and unemployed youth across South Africa. Every month, citizens depend on social assistance administered by the South African Social Security Agency (SASSA) to manage basic living expenses, while thousands of matriculants and tertiary students search for funding through the National Student Financial Aid Scheme (NSFAS), corporate bursaries, and paid learnerships. Understanding how these programs operate helps applicants avoid delays and navigate every stage with confidence.
